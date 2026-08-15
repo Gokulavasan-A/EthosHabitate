@@ -1,0 +1,32 @@
+[
+  {
+    "_id": "1",
+    "name": "Residential",
+    "order": 0,
+    "iconId": "home"
+  },
+  {
+    "_id": "2",
+    "name": "Commercial",
+    "order": 1,
+    "iconId": "building"
+  },
+  {
+    "_id": "3",
+    "name": "Interior",
+    "order": 2,
+    "iconId": "interior"
+  },
+  {
+    "_id": "4",
+    "name": "Landscape",
+    "order": 3,
+    "iconId": "landscape"
+  },
+  {
+    "_id": "f586797f-93f3-4a69-8cf7-19829895e1ec",
+    "name": "jana",
+    "order": 4,
+    "iconId": "home"
+  }
+]
